@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Vale — an open-world courier adventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="world" width="1280" height="720"></canvas>
+
+  <header id="banner">
+    <div id="crest">&#10022;</div>
+    <div>
+      <h1>EMBERFALL VALE</h1>
+      <p>an open-world courier adventure &middot; five parcels, one valley, dusk is coming</p>
+    </div>
+    <div id="clockbox">
+      <span id="timer">00:00</span>
+      <span id="coins">&#9679; 0</span>
+      <button id="soundBtn" type="button" title="Sound on/off">&#9836;</button>
+    </div>
+  </header>
+
+  <aside id="quest">
+    <h2>&#9993; THE DUSK POST</h2>
+    <p id="questText">Carry the parcel to <b>Harbor Lighthouse</b>.</p>
+    <ol id="routeList"></ol>
+    <div id="staminaWrap"><span>stamina</span><div id="staminaBar"><i id="staminaFill"></i></div></div>
+  </aside>
+
+  <canvas id="minimap" width="232" height="168"></canvas>
+  <div id="compass"><span id="compassArrow">&#10148;</span><span id="compassText">Harbor Lighthouse &middot; 0m</span></div>
+  <div id="toast" hidden></div>
+  <div id="prompt" hidden></div>
+
+  <footer id="controls">
+    <span><b>WASD / arrows</b> walk</span>
+    <span><b>click</b> walk there</span>
+    <span><b>Shift</b> run</span>
+    <span><b>E</b> deliver / ride cart</span>
+    <span><b>M</b> map</span>
+    <span><b>R</b> restart</span>
+  </footer>
+
+  <section id="mapOverlay" hidden>
+    <h2>MAP OF EMBERFALL VALE</h2>
+    <canvas id="bigmap" width="920" height="560"></canvas>
+    <p>The dashed gold line is your postal route. Press <b>M</b> or <b>Esc</b> to close.</p>
+  </section>
+
+  <section id="ending" hidden>
+    <h2>&#10022; THE VALE GLOWS AGAIN &#10022;</h2>
+    <p id="endingText"></p>
+    <button id="againBtn" type="button">Ride the route again (R)</button>
+  </section>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
